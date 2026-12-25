@@ -1,285 +1,274 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Muawwaz Naeem</title>
-    <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="css/style.css">
-
-    <!-- Box Icons -->
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muawwaz Naeem Chishti | Full Stack .NET Developer</title>
+<meta name="description" content="Muawwaz Naeem Chishti, full stack .NET developer and founder of Clanzor Tech. ASP.NET Core, React, SQL Server and AI chatbot integration.">
+<meta property="og:title" content="Muawwaz Naeem Chishti | Full Stack .NET Developer">
+<meta property="og:description" content="Founder of Clanzor Tech. Web apps, mobile apps and AI chatbots for businesses.">
+<meta property="og:image" content="https://muawwaznc.github.io/Portfolio/images/about.jpg">
+<link rel="icon" href="./images/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,600;0,800;1,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+<style>
+:root{--bg:#05070d;--bg2:#0b1020;--card:#0f1628;--line:#1c2742;--text:#e8edf5;--muted:#93a1b8;--blue:#1a9cff;--cyan:#16c8ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.6}
+a{color:var(--blue);text-decoration:none}
+a:hover{color:var(--cyan)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:'Exo 2',sans-serif;line-height:1.2}
+h2{font-size:34px;margin-bottom:8px}
+.eyebrow{color:var(--blue);font-weight:600;letter-spacing:3px;font-size:13px;text-transform:uppercase;margin-bottom:10px}
+section{padding:88px 0}
+.sub{color:var(--muted);max-width:640px;margin-bottom:36px}
+header{position:sticky;top:0;z-index:20;background:rgba(5,7,13,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{font-family:'Exo 2',sans-serif;font-weight:800;font-size:22px;color:var(--text)}
+.brand span{color:var(--blue)}
+.links{display:flex;gap:26px;flex-wrap:wrap}
+.links a{color:var(--muted);font-weight:500;font-size:15px}
+.links a:hover{color:var(--text)}
+.hero{padding:96px 0 80px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;left:-200px;top:-200px;width:520px;height:520px;background:radial-gradient(circle,rgba(26,156,255,.22),transparent 65%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.3fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:52px;font-weight:800}
+.hero h1 em{font-style:italic;color:var(--blue)}
+.role{font-size:20px;color:var(--text);margin:14px 0 18px;font-weight:500}
+.hero p{color:var(--muted);max-width:560px}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;border:1px solid var(--blue)}
+.btn.primary{background:var(--blue);color:#02060f}
+.btn.primary:hover{background:var(--cyan);color:#02060f}
+.btn.ghost{color:var(--text)}
+.btn.ghost:hover{background:rgba(26,156,255,.1);color:var(--text)}
+.socials{display:flex;gap:12px;margin-top:26px}
+.socials a{width:44px;height:44px;border:1px solid var(--line);border-radius:10px;display:grid;place-items:center;font-size:22px;color:var(--muted)}
+.socials a:hover{color:var(--text);border-color:var(--blue)}
+.photo{position:relative;justify-self:center}
+.photo img{width:340px;max-width:100%;aspect-ratio:1;object-fit:cover;border-radius:24px;border:1px solid var(--line);display:block}
+.photo:after{content:"";position:absolute;inset:-10px;border-radius:30px;border:2px solid var(--blue);opacity:.45;z-index:-1;transform:rotate(-3deg)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:56px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.stat b{font-family:'Exo 2',sans-serif;font-size:28px;display:block;color:var(--text)}
+.stat span{color:var(--muted);font-size:14px}
+.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card i{font-size:28px;color:var(--blue)}
+.card h3{font-size:20px;margin:12px 0 8px}
+.card p{color:var(--muted);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tags span{font-size:12.5px;color:#cfe3ff;background:rgba(26,156,255,.12);border:1px solid rgba(26,156,255,.25);padding:3px 10px;border-radius:999px}
+.timeline{border-left:2px solid var(--line);padding-left:28px;display:grid;gap:30px}
+.job{position:relative}
+.job:before{content:"";position:absolute;left:-36px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--blue)}
+.job .when{color:var(--blue);font-size:14px;font-weight:600}
+.job h3{font-size:20px;margin:4px 0}
+.job .org{color:var(--muted);font-size:15px;margin-bottom:8px}
+.job ul{color:var(--muted);padding-left:18px;font-size:15px}
+.proj{display:flex;flex-direction:column}
+.proj .badge{align-self:flex-start;font-size:12px;font-weight:600;color:#02060f;background:var(--blue);padding:2px 10px;border-radius:999px;margin-bottom:12px}
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.skills h3{font-size:17px;margin-bottom:10px}
+.edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.edu .when{color:var(--blue);font-weight:600;font-size:14px}
+.edu h3{font-size:18px;margin:6px 0}
+.edu p{color:var(--muted);font-size:15px}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.contact-list{display:grid;gap:12px}
+.contact-list a{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--text)}
+.contact-list a:hover{border-color:var(--blue)}
+.contact-list i{font-size:22px;color:var(--blue)}
+form{display:grid;gap:12px}
+label{font-size:14px;color:var(--muted)}
+input,textarea{width:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:12px 14px;font:inherit;margin-top:6px}
+input:focus,textarea:focus{outline:2px solid var(--blue);border-color:transparent}
+textarea{min-height:130px;resize:vertical}
+button.btn{cursor:pointer;font:inherit;font-weight:600}
+.clanzor{display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:linear-gradient(120deg,#07122a,#05070d);border:1px solid var(--line);border-radius:18px;padding:26px;margin-top:40px}
+.clanzor img{height:56px;mix-blend-mode:screen}
+.clanzor p{color:var(--muted);flex:1;min-width:240px}
+footer{padding:30px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:900px){.hero-grid,.cta{grid-template-columns:1fr}.grid3,.edu{grid-template-columns:1fr 1fr}.skills{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.hero h1{font-size:40px}.photo{order:-1}.photo img{width:240px}}
+@media(max-width:600px){.grid3,.edu,.skills{grid-template-columns:1fr}.links{display:none}section{padding:64px 0}}
+</style>
 </head>
 <body>
-    <!-- Header -->
-    <header class="header">
-        <a href="#Home" class="logo">muawwaznc.<span class="animate" style="--i:1;"></span></a>
-        <div class="bx bx-menu" id="menu-icon"><span class="animate" style="--i:2;"></span></div>
-        <nav class="navbar">
-            <a href="#home" class="active">Home</a>
-            <a href="#about">About</a>
-            <a href="#education">Journey</a>
-            <a href="#skills">Skills</a>
-            <a href="./projects.html">Projects</a>
-            <a href="#contact">Contact</a>
+<header>
+<div class="wrap nav">
+<a class="brand" href="#top">muawwaz<span>nc.</span></a>
+<nav class="links" aria-label="Main">
+<a href="#services">Services</a>
+<a href="#experience">Experience</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
 
-            <span class="active-nav"></span>
-            <span class="animate" style="--i:2;"></span>
-        </nav>
-    </header>
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<div class="hero-grid">
+<div>
+<div class="eyebrow">Full Stack .NET Developer</div>
+<h1>Hi, I'm Muawwaz<br><em>Naeem Chishti</em></h1>
+<div class="role">Founder of Clanzor Tech · Web apps, mobile apps &amp; AI chatbots</div>
+<p>I build web apps, APIs and dashboards with C#, ASP.NET Core, React and SQL Server, and I connect them to AI through the OpenAI API. I've been working with clients outside Pakistan since 2021, first on Fiverr and then on Upwork.</p>
+<div class="btns">
+<a class="btn primary" href="#contact"><i class="bx bx-send"></i>Start a project</a>
+<a class="btn ghost" href="https://wa.me/923284535624" target="_blank" rel="noopener"><i class="bx bxl-whatsapp"></i>WhatsApp</a>
+<a class="btn ghost" href="./documents/Muawwaz_Naeem_CV.pdf" target="_blank" rel="noopener"><i class="bx bx-download"></i>CV</a>
+</div>
+<div class="socials">
+<a href="https://www.upwork.com/freelancers/~01c88a949deee755d8" target="_blank" rel="noopener" aria-label="Upwork"><i class="bx bxl-upwork"></i></a>
+<a href="https://www.linkedin.com/in/muawwaznc/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+<a href="https://github.com/muawwaznc" target="_blank" rel="noopener" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+<a href="mailto:muawwaznc@gmail.com" aria-label="Email"><i class="bx bx-envelope"></i></a>
+</div>
+</div>
+<div class="photo"><img src="./images/about.jpg" alt="Muawwaz Naeem Chishti"></div>
+</div>
+<div class="stats">
+<div class="stat"><b>17</b><span>Upwork jobs completed</span></div>
+<div class="stat"><b>1,100+</b><span>Hours of client work</span></div>
+<div class="stat"><b>2021</b><span>Freelancing since</span></div>
+<div class="stat"><b>BSc</b><span>Computer Engineering, UET Lahore</span></div>
+</div>
+</div>
+</section>
 
-    <!-- Home Section -->
-    <section class="home show-animate" id="home">
-        <div class="home-content">
-            <h1>Hi, I'm <span>Muawwaz Naeem Chishti</span><span class="animate" style="--i:2;"></span></h1>
-            <div class="text-animate">
-                <h3>Computer Engineer</h3>
-                <span class="animate" style="--i:3;"></span>
-            </div>
-            <p>I'm a skilled web developer known for creating captivating and responsive websites. Specializing in custom HTML, CSS, JavaScript, Bootstrap, Node.js, and React.js development. Proficient in backend tech including Django and C# ASP.NET. Experienced with SQLite, MySQL, and SQL Server databases.<span class="animate" style="--i:4;"></span></p>
-            <div class="btn-box">
-                <a href="./documents/Muawwaz_Naeem_CV.pdf" target="_blank" class="btn">Download CV</a>
-                <a href="https://wa.me/+923284535624" class="btn"><i style="font-size: 30px;" class='bx bxl-whatsapp'></i>Let's Talk</a>
-                <span class="animate" style="--i:5;"></span>
-            </div>
-        </div>
-        <div class="home-sci">
-            <a href="https://www.upwork.com/freelancers/muawwaznc" target="_blank"><i class='bx bxl-upwork'></i></a>
-            <a href="https://www.linkedin.com/in/muawwaznc/" target="_blank"><i class='bx bxl-linkedin'></i></a>
-            <a href="https://github.com/muawwaznc" target="_blank"><i class='bx bxl-github'></i></a>
-            <span class="animate" style="--i:6;"></span>
-        </div>
-        <div class="home-imgHover"></div>
-        <span class="animate home-img" style="--i:7;"></span>
-    </section>
+<section id="services" class="alt">
+<div class="wrap">
+<div class="eyebrow">What I do</div>
+<h2>Services</h2>
+<p class="sub">Most of my work falls into one of these. If yours doesn't, send it anyway and I'll tell you honestly if I'm the right fit.</p>
+<div class="grid3">
+<div class="card"><i class="bx bx-code-alt"></i><h3>Web apps &amp; dashboards</h3><p>Custom business apps, admin panels and internal tools built on ASP.NET Core or MVC with SQL Server, and a React front end where it helps.</p></div>
+<div class="card"><i class="bx bx-bot"></i><h3>AI chatbots &amp; integrations</h3><p>Chatbots connected to your own data or website, OpenAI integrations inside existing apps, and backend work to make AI features fast and reliable.</p></div>
+<div class="card"><i class="bx bx-mobile-alt"></i><h3>Mobile apps</h3><p>Android and iOS apps with React Native and Expo, from first build to Play Store release and ongoing fixes.</p></div>
+<div class="card"><i class="bx bx-plug"></i><h3>APIs &amp; integrations</h3><p>REST APIs with Swagger docs, mail server and third-party service integrations, and clean handover so your team can use them.</p></div>
+<div class="card"><i class="bx bx-wrench"></i><h3>Fixes &amp; legacy .NET</h3><p>Bug fixing, slow queries and upgrades for older .NET projects that still run the business.</p></div>
+<div class="card"><i class="bx bx-cloud-upload"></i><h3>Deployment &amp; hosting</h3><p>CI/CD pipelines, server moves, domains and hosting on Azure or regular servers, without downtime.</p></div>
+</div>
+</div>
+</section>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-        <h2 class="heading">About <span>Me</span><span class="animate scroll" style="--i:1;"></span></h2>
-        <div class="about-img">
-            <img src="images/about.jpg" alt="">
-            <span class="circle-spin"></span>
-            <span class="animate scroll" style="--i:2;"></span>
-        </div>
-        <div class="about-content">
-            <h3>Computer Engineer!<span class="animate scroll" style="--i:3;"></span></h3>
-            <p>I want to apply my technical knowledge to identify, analyze, and solve complex problems in the field of computer engineering. This could involve designing new algorithms, developing efficient systems, optimizing performance, or creating innovative solutions.<span class="animate scroll" style="--i:4;"></span></p>
-            <div class="btn-box btns">
-                <a href="./About.html" class="btn">Read More</a>
-                <span class="animate scroll" style="--i:5;"></span>
-            </div>
-        </div>
-    </section>
+<section id="experience">
+<div class="wrap">
+<div class="eyebrow">Where I've worked</div>
+<h2>Experience</h2>
+<p class="sub">Freelance and client work, most recent first.</p>
+<div class="timeline">
+<div class="job"><div class="when">2025 – Present</div><h3>Founder &amp; Lead Developer</h3><div class="org">Clanzor Tech · Lahore · Remote</div>
+<ul><li>Small software studio taking on web, mobile and AI projects for clients abroad</li><li>I lead the development and work directly with each client</li></ul></div>
+<div class="job"><div class="when">Oct 2023 – Present</div><h3>Full Stack .NET Developer</h3><div class="org">Upwork · Freelance · Remote</div>
+<ul><li>ASP.NET MVC and ASP.NET Core apps and Web APIs, about 1,100 hours across 17 contracts</li><li>Upgraded the backend of an AI-powered chatbot, and moved a ChatGPT-based chatbot to a new host (both rated 5 stars)</li><li>Set up a CI/CD pipeline for an MVC and Web API project, with Swagger docs</li><li>Built a C# and SQL Server reporting system over about 325 hours</li><li>Mail server integration, server migrations and bug fixes on live .NET sites</li></ul></div>
+<div class="job"><div class="when">Jun 2024 – Sep 2024</div><h3>MERN Stack Developer</h3><div class="org">Upwork · Freelance · Remote</div>
+<ul><li>Built an AI chatbot and a landing page with MongoDB, Express, React and Node.js</li><li>Wrote the REST APIs, set up the domain and hosting, and deployed the app</li></ul></div>
+<div class="job"><div class="when">Nov 2021 – May 2024</div><h3>C# Developer</h3><div class="org">Fiverr · Freelance · Remote</div>
+<ul><li>Desktop apps and small 2D games in C# with WPF and Windows Forms</li><li>Connected apps to SQL databases and AWS services</li></ul></div>
+<div class="job"><div class="when">Oct 2022 – Apr 2023</div><h3>Web Developer (Internship)</h3><div class="org">Back to AI · Lahore</div>
+<ul><li>Worked on the company's official website with React.js and HTML5</li></ul></div>
+</div>
+</div>
+</section>
 
-    <!-- Education Section -->
-    <section class="education" id="education">
-        <h2 class="heading">My <span>Journey</span><span class="animate scroll" style="--i:1;"></span></h2>
-        <div class="education-row">
-            <div class="education-column">
-                <h3 class="title">Education<span class="animate scroll" style="--i:2;"></span></h3>
-                <div class="education-box">
-                    <div class="education-content">
-                        <div class="content">
-                            <div class="year"><i class='bx bxs-calendar'></i> 2022 - ongoing</div>
-                            <h3>Computer Engineering - University of Engineering and Technology Lahore</h3>
-                            <p>Currently, I am a first year student of Computer Engineering at University of Engineering and Technology Lahore.</p>
-                        </div>
-                    </div>
+<section id="projects" class="alt">
+<div class="wrap">
+<div class="eyebrow">Selected work</div>
+<h2>Projects</h2>
+<p class="sub">Client projects first. Details are kept short because most of this work is under client agreements.</p>
+<div class="grid3">
+<div class="card proj"><span class="badge">Client · 5★</span><h3>Backend upgrade for an AI-powered chatbot</h3><p>Reworked the backend structure, sped up the APIs the chatbot depends on, and connected the AI side to the rest of the app.</p><div class="tags"><span>AI Chatbot</span><span>API</span><span>Backend</span></div></div>
+<div class="card proj"><span class="badge">Client · 5★</span><h3>ASP.NET MVC &amp; Web API with CI/CD</h3><p>Features for an MVC app and its Web API, Swagger docs for the client's team, and an automatic build and deploy pipeline.</p><div class="tags"><span>ASP.NET MVC</span><span>Web API</span><span>Swagger</span><span>CI/CD</span></div></div>
+<div class="card proj"><span class="badge">Client</span><h3>QResult: athletics results website</h3><p>Competition results, events and photos for an athletics club, with an admin panel and a public results page.</p><div class="tags"><span>Blazor Server</span><span>Azure SQL</span><span>Azure Blob</span></div></div>
+<div class="card proj"><span class="badge">Client · Play Store</span><h3>Athletics competition app</h3><p>Mobile app for the same club: results and event media for users, content management for admins, filters and role-based access.</p><div class="tags"><span>React Native</span><span>Expo</span><span>Node.js</span></div></div>
+<div class="card proj"><span class="badge">Client</span><h3>Lean Build: construction management</h3><p>Turned plain HTML templates into a working project and construction management platform with charts and a full backend.</p><div class="tags"><span>Django</span><span>PostgreSQL</span><span>Bootstrap</span></div></div>
+<div class="card proj"><span class="badge">Client</span><h3>Plant management system</h3><p>Internal web app with separate admin and user roles, cart and order history, and plant management with image upload.</p><div class="tags"><span>ASP.NET MVC</span><span>Entity Framework</span><span>SQL Server</span></div></div>
+<div class="card proj"><span class="badge">Client · 5★</span><h3>C# web reporting system</h3><p>Reporting on SQL Server data, built and trained over about 325 hours of work.</p><div class="tags"><span>C#</span><span>SQL Server</span></div></div>
+<div class="card proj"><span class="badge">University</span><h3>Hand gesture recognition</h3><p>Controls Windows with hand movements: switching windows, opening the start menu and showing the desktop.</p><div class="tags"><span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>TensorFlow</span></div></div>
+<div class="card proj"><span class="badge">University</span><h3>E-commerce web app</h3><p>Multi-user store with separate seller and buyer roles on a SQL database.</p><div class="tags"><span>ASP.NET</span><span>C#</span><span>SQL</span></div></div>
+</div>
+</div>
+</section>
 
-                    <div class="education-content">
-                        <div class="content">
-                            <div class="year"><i class='bx bxs-calendar'></i> 2019 - 2021</div>
-                            <h3>Intermediate - Govt. College of Science</h3>
-                            <p>I have completed my intermediate (ICS) with Computer Science, Physics, and Mathematics and got 92.81% marks.</p>
-                        </div>
-                    </div>
+<section id="skills">
+<div class="wrap">
+<div class="eyebrow">Tools I use</div>
+<h2>Skills</h2>
+<p class="sub">What I reach for on client work.</p>
+<div class="skills">
+<div class="card"><h3>Backend</h3><div class="tags"><span>C#</span><span>ASP.NET Core</span><span>ASP.NET MVC</span><span>Web API</span><span>Entity Framework</span><span>Node.js</span><span>Python / Django</span></div></div>
+<div class="card"><h3>Frontend &amp; mobile</h3><div class="tags"><span>React</span><span>React Native</span><span>Blazor</span><span>JavaScript</span><span>HTML / CSS</span><span>Bootstrap</span></div></div>
+<div class="card"><h3>Data &amp; AI</h3><div class="tags"><span>SQL Server</span><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>OpenAI API</span><span>Chatbots</span></div></div>
+<div class="card"><h3>Cloud &amp; delivery</h3><div class="tags"><span>Azure</span><span>CI/CD</span><span>Swagger</span><span>Git</span><span>IIS</span><span>AWS</span></div></div>
+</div>
+</div>
+</section>
 
-                    <div class="education-content">
-                        <div class="content">
-                            <div class="year"><i class='bx bxs-calendar'></i> 2017 - 2019</div>
-                            <h3>Matric - Mansoorah Model High School</h3>
-                            <p>I have completed my matriculation with Computer Science, Physics, Chemistry, and Mathematics and got 85.72% marks.</p>
-                        </div>
-                    </div>
+<section class="alt">
+<div class="wrap">
+<div class="eyebrow">Education</div>
+<h2>Education</h2>
+<div class="edu" style="margin-top:28px">
+<div class="card"><div class="when">2022 – 2026</div><h3>BSc Computer Engineering</h3><p>University of Engineering and Technology, Lahore</p></div>
+<div class="card"><div class="when">2019 – 2021</div><h3>Intermediate (ICS)</h3><p>Govt. College of Science, Lahore · 92.81%</p></div>
+<div class="card"><div class="when">2017 – 2019</div><h3>Matriculation</h3><p>Mansoorah Model High School · 85.72%</p></div>
+</div>
+</div>
+</section>
 
-                    <span class="animate scroll" style="--i:3;"></span>
-                </div>
-            </div>
+<section id="contact">
+<div class="wrap">
+<div class="cta">
+<div>
+<div class="eyebrow">Let's talk</div>
+<h2>Have a project in mind?</h2>
+<p class="sub">Tell me what you're building. I usually reply the same day with questions and a rough plan.</p>
+<div class="contact-list">
+<a href="mailto:muawwaznc@gmail.com"><i class="bx bx-envelope"></i>muawwaznc@gmail.com</a>
+<a href="https://wa.me/923284535624" target="_blank" rel="noopener"><i class="bx bxl-whatsapp"></i>WhatsApp: +92 328 4535624</a>
+<a href="https://www.upwork.com/freelancers/~01c88a949deee755d8" target="_blank" rel="noopener"><i class="bx bxl-upwork"></i>Hire me on Upwork</a>
+<a href="https://www.linkedin.com/in/muawwaznc/" target="_blank" rel="noopener"><i class="bx bxl-linkedin"></i>LinkedIn</a>
+</div>
+</div>
+<form id="contactForm">
+<label>Your name<input id="cName" type="text" required autocomplete="name"></label>
+<label>Your email<input id="cEmail" type="email" required autocomplete="email"></label>
+<label>What do you need?<textarea id="cMsg" required></textarea></label>
+<button type="submit" class="btn primary"><i class="bx bx-send"></i>Send message</button>
+</form>
+</div>
+<div class="clanzor">
+<img src="./images/clanzor-tech-logo.png" alt="Clanzor Tech">
+<p>For bigger projects I work through Clanzor Tech, my software studio. Ideas into software.</p>
+<a class="btn ghost" href="https://muawwaznc.github.io/clanzortech/" target="_blank" rel="noopener">Visit Clanzor Tech</a>
+</div>
+</div>
+</section>
+</main>
 
-            <!-- <div class="education-column">
-                <h3 class="title">Experience<span class="animate scroll" style="--i:4;"></span></h3>
-                <div class="education-box">
-                    <div class="education-content">
-                        <div class="content">
-                            <div class="year"><i class='bx bxs-calendar'></i>Oct 2022 - Apr 2023 · 7 mos</div>
-                            <h3>Web Developer - BackToAI</h3>
-                            <p>I have done an internship as a Web Developer at BackToAI.<br><a class="company-link" href="https://www.backtoai.com/" target="_blank">https://www.backtoai.com/</a></p>
-                        </div>
-                    </div>
+<footer>
+<div class="wrap"><span>© <span id="yr">2026</span> Muawwaz Naeem Chishti</span><span>Lahore, Pakistan · Working with clients worldwide</span></div>
+</footer>
 
-                    <div class="education-content">
-                        <div class="content">
-                            <div class="year"><i class='bx bxs-calendar'></i>May 2023 - Present · 2 mos</div>
-                            <h3>Co-Director Finance - ACM UET Lahore</h3>
-                            <p>I am currently a Co-Director Finance at UET Lahore Chapter of ACM (the Association for Computing Machinery) society. <a class="company-link" href="https://www.linkedin.com/posts/acm-uet-lahore_uetacm-uetacmstudentchapterlahore-acmuetlahore-activity-7068138777071747072-3z_u?utm_source=share&utm_medium=member_desktop" target="_blank">https://www.linkedin.com/ACM-UET-Lahore</a></p>
-                        </div>
-                    </div>
-
-                    <span class="animate scroll" style="--i:5;"></span>
-                </div>
-            </div> -->
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section class="skills" id="skills">
-        <h2 class="heading">My <span>Skills</span><span class="animate scroll" style="--i:1;"></span></h2>
-        <div class="skills-row">
-            <div class="skills-column">
-                <h3 class="title">Coding Skills<span class="animate scroll" style="--i:2;"></span></h3>
-                <div class="skills-box">
-                    <div class="skills-content">
-                        <div class="progress">
-                            <h3>HTML <span>90%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-
-                        <div class="progress">
-                            <h3>CSS <span>80%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-
-                        <div class="progress">
-                            <h3>JavaScript <span>65%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-
-                        <div class="progress">
-                            <h3>Python <span>75%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-
-                        <div class="progress">
-                            <h3>C# <span>90%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-
-                        <div class="progress">
-                            <h3>C++ <span>75%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-
-                        <span class="animate scroll" style="--i:3;"></span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="skills-column">
-                <h3 class="title">Professional Skills<span class="animate scroll" style="--i:4;"></span></h3>
-                <div class="skills-box">
-                    <div class="skills-content">
-                        <div class="progress">
-                            <h3>Web Design <span>80%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-
-                        <div class="progress">
-                            <h3>Web Development <span>90%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-
-                        <div class="progress">
-                            <h3>Graphic Design <span>85%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-
-                        <div class="progress">
-                            <h3>Windows Application (WinForms) <span>90%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-
-                        <div class="progress">
-                            <h3>Visual Studio <span>90%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-
-                        <div class="progress">
-                            <h3>OOP <span>95%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-
-                        <span class="animate scroll" style="--i:5;"></span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <h2 class="heading">Contact <span>Me!</span><span class="animate scroll" style="--i:1;"></span></h2>
-        
-        <form onsubmit="submitContactUsForm(event)" method="post">
-            <div class="input-box">
-                <div class="input-field">
-                    <input id="nameInput" type="text" placeholder="Full Name" required>
-                    <span class="focus"></span>
-                </div>
-
-                <div class="input-field">
-                    <input id="emailInput" type="email" placeholder="Email" required>
-                    <span class="focus"></span>
-                </div>
-
-                <span class="animate scroll" style="--i:3;"></span>
-            </div>
-
-            <div class="input-box">
-                <div class="input-field">
-                    <input id="mobileNumberInput" type="tel" placeholder="Mobile Number" required>
-                    <span class="focus"></span>
-                </div>
-
-                <div class="input-field">
-                    <input id="subjectInput" type="text" placeholder="Subject" required>
-                    <span class="focus"></span>
-                </div>
-
-                <span class="animate scroll" style="--i:5;"></span>
-            </div>
-
-            <div class="textarea-field">
-                <textarea id="messageInput" cols="30" rows="10" placeholder="Message..." required></textarea>
-                <span class="focus"></span>
-                <span class="animate scroll" style="--i:7;"></span>
-            </div>
-
-            <div class="btn-box btns">
-                <button type="submit" class="btn">Submit</button>
-                <span class="animate scroll" style="--i:9;"></span>
-            </div>
-        </form>
-    </section>
-
-    <!-- Footer Section -->
-    <footer class="footer">
-        <div class="footer-text">
-            <p>Copyright &copy; 2023 by muawwznc | All Rights Reserved</p>
-            <span class="animate scroll" style="--i:1;"></span>
-        </div>
-        <div class="footer-iconTop">
-            <a href="#"><i class="bx bx-up-arrow-alt"></i></a>
-            <span class="animate scroll" style="--i:3;"></span>
-        </div>
-    </footer>
-    
-    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
-    <script src="js/sendEmail.js"></script>
-    <script src="js/script.js"></script>
-</body>
 <script>
-    var home = document.getElementById("home");
-    home.style.background = "url('./images/home.jpg') no-repeat";
+document.getElementById('yr').textContent = new Date().getFullYear();
+document.getElementById('contactForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var n = document.getElementById('cName').value.trim();
+  var em = document.getElementById('cEmail').value.trim();
+  var m = document.getElementById('cMsg').value.trim();
+  var body = m + '\n\n' + n + '\n' + em;
+  window.location.href = 'mailto:muawwaznc@gmail.com?subject=' + encodeURIComponent('Project enquiry from ' + n) + '&body=' + encodeURIComponent(body);
+});
 </script>
+</body>
 </html>
